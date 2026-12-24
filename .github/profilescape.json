@@ -1,0 +1,28 @@
+{
+  "theme": "aurora",
+  "excludeRepos": ["test"],
+  "repos": ["BalletLab", "field-day", "Personal-Stylist", "medical-document-search"],
+  "options": {
+    "hero": {
+      "name": "Emi Matsui",
+      "role": "CS @ UW Allen School · Backend & AI Developer",
+      "tagline": ["Building trustworthy, human-centered AI", "to reduce healthcare disparities."],
+      "chips": ["Python", "Java", "FastAPI", "SQLite"],
+      "status": "Seattle, WA · from Japan",
+      "statusColor": "success",
+      "codeLanguage": "python",
+      "codeFile": "emi.py",
+      "code": "class Emi:\n    school   = \"UW Allen School · B.S. CS '30\"\n    based_in = \"Seattle, WA (from Japan)\"\n    speaks   = [\"Japanese\", \"English\"]\n    builds   = [\"backend APIs\", \"explainable AI\"]\n    learning = [\"deep learning\", \"AI agents\"]\n    mission  = \"AI that closes healthcare gaps\""
+    },
+    "stack": {
+      "icons": ["python", "java", "fastapi", "sqlite", "numpy", "pandas", "opencv", "git"],
+      "style": "tiles"
+    },
+    "socials": {
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/emi-matsui-9a375b26b/"
+      }
+    },
+    "repos": { "count": 4, "descriptionLines": 2 }
+  }
+}
