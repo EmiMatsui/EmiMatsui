@@ -1,4 +1,87 @@
 <!-- profilescape:start -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/hero-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/hero-light.svg" alt="Emi Matsui — CS @ UW Allen School · Backend &amp; AI Developer" width="100%" />
+</picture>
+
+<p align="center">
+<a href="https://github.com/EmiMatsui">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/social-github-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/social-github-light.svg" alt="GitHub" />
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/emi-matsui-9a375b26b/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/social-linkedin-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/social-linkedin-light.svg" alt="LinkedIn" />
+</picture>
+</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-light.svg" alt="GitHub stats: 36 contributions in the last 12 months. Current streak: 2 days, Longest streak: 2 days, Commits: 15 past year, All-time: 53 since 2025, Best week: 11 in 7 days, On GitHub: 1 year." width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/3d-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/3d-light.svg" alt="3D contribution landscape: 36 contributions in the last year" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Python 42.3%, Rich Text Format 30.0%, JavaScript 10.7%, CSS 8.2%, HTML 4.5%, SCSS 4.3%" width="100%" />
+</picture>
+
+<table>
+  <tr>
+    <td width="50%">
+<a href="https://github.com/EmiMatsui/BalletLab">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-balletlab-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-balletlab-light.svg" alt="BalletLab" width="100%" />
+</picture>
+</a>
+    </td>
+    <td width="50%">
+<a href="https://github.com/EmiMatsui/field-day">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-field-day-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-field-day-light.svg" alt="field-day" width="100%" />
+</picture>
+</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%">
+<a href="https://github.com/EmiMatsui/Personal-Stylist">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-personal-stylist-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-personal-stylist-light.svg" alt="Personal-Stylist" width="100%" />
+</picture>
+</a>
+    </td>
+    <td width="50%">
+<a href="https://github.com/EmiMatsui/medical-document-search">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-medical-document-search-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-medical-document-search-light.svg" alt="medical-document-search" width="100%" />
+</picture>
+</a>
+    </td>
+  </tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stack-light.svg" alt="Tech stack: Python, Java, FastAPI, SQLite, NumPy, pandas, OpenCV, Git" width="100%" />
+</picture>
+
 <!-- profilescape:end -->
 
 ## 👋 Hi, I'm Emi
