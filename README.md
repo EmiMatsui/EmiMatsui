@@ -41,7 +41,7 @@
 <a href="https://github.com/EmiMatsui/BalletLab">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-balletlab-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-balletlab-light.svg" alt="BalletLab" width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-balletlab-light.svg" alt="BalletLab: AI ballet coach: compares dancers&#39; movements to a reference with MediaPipe pose tracking + Dynamic Time Warping." width="100%" />
 </picture>
 </a>
     </td>
@@ -49,7 +49,7 @@
 <a href="https://github.com/EmiMatsui/field-day">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-field-day-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-field-day-light.svg" alt="field-day" width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-field-day-light.svg" alt="field-day: SunPocket: weather-aware schedule optimizer using lexicographic optimization + CVaR. FastAPI backend, 183 tests." width="100%" />
 </picture>
 </a>
     </td>
@@ -62,7 +62,7 @@
 <a href="https://github.com/EmiMatsui/Personal-Stylist">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-personal-stylist-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-personal-stylist-light.svg" alt="Personal-Stylist" width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-personal-stylist-light.svg" alt="Personal-Stylist: Peak Style (DubHacks 2026): AI outfit recommendations based on the weather. I built the FastAPI + Gemini backend." width="100%" />
 </picture>
 </a>
     </td>
@@ -70,7 +70,7 @@
 <a href="https://github.com/EmiMatsui/medical-document-search">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-medical-document-search-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-medical-document-search-light.svg" alt="medical-document-search" width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/repo-emimatsui-medical-document-search-light.svg" alt="medical-document-search: File Navi: semantic document search with FAISS + SentenceTransformers, with AI-generated Japanese summaries." width="100%" />
 </picture>
 </a>
     </td>
