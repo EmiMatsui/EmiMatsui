@@ -22,17 +22,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-light.svg" alt="GitHub stats: 63 contributions in the last 12 months. Current streak: 4 days, Longest streak: 4 days, Commits: 40 past year, All-time: 89 since 2025, Best week: 26 in 7 days, On GitHub: 1 year." width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-light.svg" alt="GitHub stats: 82 contributions in the last 12 months. Current streak: 5 days, Longest streak: 5 days, Commits: 58 past year, All-time: 108 since 2025, Best week: 45 in 7 days, On GitHub: 1 year." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/3d-light.svg" alt="3D contribution landscape: 63 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/3d-light.svg" alt="3D contribution landscape: 82 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/languages-light.svg" alt="Most used languages (by commits): TypeScript 47.4%, Python 33.0%, Rich Text Format 8.6%, HTML 5.3%, CSS 2.3%, JavaScript 1.7%, Other 1.7%" width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Python 49.2%, TypeScript 35.8%, Rich Text Format 5.7%, HTML 5.2%, JavaScript 1.5%, CSS 1.4%, Other 1.2%" width="100%" />
 </picture>
 
 <table>
