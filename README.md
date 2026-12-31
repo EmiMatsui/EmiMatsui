@@ -22,7 +22,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-light.svg" alt="GitHub stats: 82 contributions in the last 12 months. Current streak: 0 days, Longest streak: 5 days, Commits: 58 past year, All-time: 108 since 2025, Best week: 31 in 7 days, On GitHub: 1 year." width="100%" />
+  <img src="https://raw.githubusercontent.com/EmiMatsui/EmiMatsui/profilescape-output/stats-light.svg" alt="GitHub stats: 82 contributions in the last 12 months. Current streak: 0 days, Longest streak: 5 days, Commits: 58 past year, All-time: 108 since 2025, Best week: 29 in 7 days, On GitHub: 1 year." width="100%" />
 </picture>
 
 <picture>
